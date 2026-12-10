@@ -1,0 +1,35 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Zaproponuj temat na AI Jam Łódź. Inni klikną ⬆, jeśli chcą posłuchać, a reakcja 🚀 znaczy „mogę poprowadzić albo pokazać”.
+  - type: textarea
+    id: dlaczego
+    attributes:
+      label: Dlaczego warto o tym pogadać?
+      description: 1–3 zdania. Co z tego wyniesiemy?
+    validations:
+      required: true
+  - type: textarea
+    id: linki
+    attributes:
+      label: Linki (opcjonalnie)
+      description: Artykuł, repozytorium, film, wątek z WhatsAppa.
+  - type: dropdown
+    id: prowadzenie
+    attributes:
+      label: Kto poprowadzi?
+      options:
+        - Ja poprowadzę dyskusję
+        - Ja pokażę demo / swój projekt
+        - Szukam prowadzącego – chcę posłuchać
+    validations:
+      required: true
+  - type: dropdown
+    id: czas
+    attributes:
+      label: Ile czasu?
+      options:
+        - 5 min (szybkie pokazanie)
+        - 15 min
+        - 30 min
