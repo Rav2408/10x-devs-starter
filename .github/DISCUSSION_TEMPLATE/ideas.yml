@@ -2,7 +2,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Zaproponuj temat na AI Jam Łódź. Inni klikną ⬆, jeśli chcą posłuchać, a reakcja 🚀 znaczy „mogę poprowadzić albo pokazać”.
+        Zaproponuj temat na AI Jam Łódź. Inni klikną ⬆, jeśli chcą posłuchać. Wszystko jest publiczne – nie wrzucaj danych z pracy.
   - type: textarea
     id: dlaczego
     attributes:
